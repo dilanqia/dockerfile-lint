@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026-05-24
+
+- feat: add core security rules implementation
+
 ## 2026-05-23
 
 - feat: basic Dockerfile parser functionality
