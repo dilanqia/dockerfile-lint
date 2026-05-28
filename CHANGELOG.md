@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026-05-28
+
+- feat: error handling for layer analysis
+
 ## 2026-05-27
 
 - feat: add validation logic
