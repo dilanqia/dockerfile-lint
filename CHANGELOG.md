@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026-05-29
+
+- feat: improve rule engine handling
+
 ## 2026-05-28
 
 - feat: error handling for layer analysis
