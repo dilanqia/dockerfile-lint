@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026-06-03
+
+- chore: update dependencies
+
 ## 2026-06-01
 
 - refactor: restructure Dockerfile parser module
