@@ -1,0 +1,36 @@
+{
+  "name": "dockerfile-lint",
+  "version": "0.1.0",
+  "description": "Linter for Dockerfiles — best practices, security, and layer optimization",
+  "main": "dist/index.js",
+  "bin": {
+    "dockerfile-lint": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "jest --coverage",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "dockerfile",
+    "lint",
+    "security",
+    "docker",
+    "devops",
+    "best-practices"
+  ],
+  "author": "dilanqia",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.14.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.4",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
